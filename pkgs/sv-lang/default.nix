@@ -4,9 +4,9 @@
   lib,
   tomlplusplus,
   nix-update-script,
-  version ? "unstable-2026-11-17",
-  rev ? "5216a3d37b06786fca1b646c85f41f3d46fde7cf",
-  hash ? "sha256-Ye6ZlqYiSrwH1nsuHSGMAwJfFLxs+nSwPZ5HGb/B4EU=",
+  version ? "unstable-2026-12-04",
+  rev ? "d8ec29f51408ab4b008a12f64ae2dd25dfec00d5",
+  hash ? "sha256-3c8fxp11/ShqW63XITvfOI6fOHJTMtdD0j0VFUWlCgo=",
   ...
 }:
 
