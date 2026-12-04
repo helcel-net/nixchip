@@ -6,13 +6,13 @@
   sbt,
   scala-cli,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-04",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "63ad337afd0c2e450b1a06d026f8121c49cbcbab"
+      "3c131d18422d938236749f52b04169b4b1685c21"
     else
       "v${version}",
-  hash ? "sha256-yb+YLbLAKJoOGxF8HeRqGEUXZn3KT+r1NMw1uqW9vDM=",
+  hash ? "sha256-T0Cp+f6lh7EOUksQjk7VHfgPeFBXfqSRHUcqnmDDl2g=",
 }:
 
 stdenvNoCC.mkDerivation {
