@@ -295,9 +295,9 @@ let
 
     ghdl_6 = callPackage ./ghdl {
       ghdl = basePkgs.ghdl;
-      version = "6.0.0";
-      rev = "v6.0.0";
-      hash = "sha256-Q5lAWMa1SFjoIJTdWlHSbS4Cg5RYWiej8F05Xrz9ArY=";
+      version = "6.1.0";
+      rev = "v6.1.0";
+      hash = "sha256-B9uh9offcL/EIDdXok597DtomO1HemvoazA7KRDIheg=";
     };
     ghdl = callPackage ./ghdl {
       ghdl = basePkgs.ghdl;
