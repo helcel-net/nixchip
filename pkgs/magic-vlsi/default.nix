@@ -3,10 +3,10 @@
   fetchFromGitHub,
   magic-vlsi,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-04",
   rev ?
-    if lib.hasPrefix "unstable-" version then "4205ad22bf919cc183af997b60c21140fd6d6fa9" else version,
-  hash ? "sha256-jOc6UpGYqj+UJkvaJ6DdYQnaB6CQrkieV1nGk23yD7Q=",
+    if lib.hasPrefix "unstable-" version then "6ca126a72484ac58d1a7116fe5a32ce162b9a15c" else version,
+  hash ? "sha256-ABCuH6ijZYOaa8VE+2sNSJ7hW/mzB5HoMifg2Zt9P/Q=",
   ...
 }:
 
