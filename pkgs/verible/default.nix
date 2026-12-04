@@ -20,14 +20,14 @@
   bison,
   flex,
   python3,
-  version ? "unstable-2026-11-17",
-  rev ? "c6b29d6251f66f54dd4d42050bab87f01f961f2a",
-  hash ? "sha256-QedWoBRalRKmrz7H+omqHhEMcqHQ796Wlzsyb0pOLXQ=",
+  version ? "unstable-2026-12-04",
+  rev ? "230db676d1b8af4adaa6a373de14e92ae69b7201",
+  hash ? "sha256-SInQ4Fgv+WTLAiFNJBMtzCjYjhl/rUG/WQ1Ym8J93s0=",
   # git-describe string embedded in --version output (last tag + commits since);
   # not bot-maintained, so it can lag behind rev -- cosmetic only.
   gitVersion ? "v0.0-4157-gfdbac312",
-  registryRev ? "6e097e58caf8fdceb8efae0ae21d1ab871a25a82",
-  registryHash ? "sha256-LwdDEs7uQdKG1L64Pv6u/YNycKPDPGt9PvT+uh+Zlv0=",
+  registryRev ? "39b4ba5950ad6688aad406f3a7bdc0587ffc72c4",
+  registryHash ? "sha256-9+S8VAgChATtmng3G0yq0fjDR6/vo1oXHLIfI6DiruY=",
   depsHash ? "sha256-RXji3oV9ccUfje8+i73w7dox9e4wZH3KADJ+YecFgL4=",
 }:
 
