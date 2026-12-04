@@ -747,11 +747,11 @@ let
       rev = "v1.2.0";
       hash = "sha256-xz5acJJLRfWsJmcPL3R2PWwZgnBRUHibkGf1sHVUPn4=";
     });
-    openfpgaloader = branchOverride basePkgs.openfpgaloader "unstable-2026-11-18" (githubSource {
+    openfpgaloader = branchOverride basePkgs.openfpgaloader "unstable-2026-12-04" (githubSource {
       owner = "trabucayre";
       repo = "openFPGALoader";
-      rev = "ab8c9477939c155e07c1264819d6125715103e3f";
-      hash = "sha256-AmG48Rr3JrDfKRPw610gL72Jj7BGwXI90ZS+PoQ7MpU=";
+      rev = "ea44bb1beab9057da40815ef34df3e5b05938e76";
+      hash = "sha256-Ajsbu3iIwfbs3uhnB+AoTOtnr8NoJwD5n34D1f7Mcp8=";
     });
     vtr_7 = callPackage ./vtr7 {
       version = "7";
