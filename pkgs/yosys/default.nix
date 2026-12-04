@@ -15,9 +15,9 @@
   tcl,
   zlib,
   nix-update-script,
-  version ? "unstable-2026-11-17",
-  rev ? "583f380c6855d5ffbecfad76554b4d46ce84f166",
-  hash ? "sha256-0It30HyhoJqL6I0bIq9CvX4an0WUgOzecfzU1BfGK4E=",
+  version ? "unstable-2026-12-04",
+  rev ? "ba4429026e6a623d46abfa23c54c9724ece99443",
+  hash ? "sha256-rOProfFIGA1XmubzngmHgX3ummv04oI69kxirt/3IAo=",
   useCmake ? false,
   ...
 }:
