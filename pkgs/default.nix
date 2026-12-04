@@ -973,11 +973,11 @@ let
       rev = "z3-4.16.0";
       hash = "sha256-DnhX3kxggnFmyYwXEPBsBA1rh4oor1oIJR5TMJk/jvc=";
     });
-    z3_5 = pinnedOverride (basePkgs.z3.overrideAttrs z3Fixes) "5.4.1" (githubSource {
+    z3_5 = pinnedOverride (basePkgs.z3.overrideAttrs z3Fixes) "5.4.2" (githubSource {
       owner = "Z3Prover";
       repo = "z3";
-      rev = "z3-5.4.1";
-      hash = "sha256-wac7ZB8HOFxcw5fdOfWu8wiMHFQ/z+dLMJE4Q32xbsI=";
+      rev = "z3-5.4.2";
+      hash = "sha256-8amwRhQeOu6Rr2fJd6zjx/2SqrwCxFq12d1xA9JM9gI=";
     });
     z3 = branchOverride (basePkgs.z3.overrideAttrs z3Fixes) "unstable-2026-11-18" (githubSource {
       owner = "Z3Prover";
