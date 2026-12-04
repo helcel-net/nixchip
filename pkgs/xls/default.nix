@@ -4,8 +4,8 @@
   fetchurl,
   autoPatchelfHook,
   makeWrapper,
-  version ? "0.0.0-11160-gc49dbfadc",
-  hash ? "sha256-5gsXb0FAxn2VFNQkibUf7K9s593cJI6uhVcy2KAyoAo=",
+  version ? "0.0.0-11318-gcc12d8307",
+  hash ? "sha256-uurfOF+czQ4/wOiBk4jeqy6p3kY7uzu9Kq4kMHzj+r4=",
 }:
 
 # Upstream's prebuilt release: building XLS from source means Bazel plus its
