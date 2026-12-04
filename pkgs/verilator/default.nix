@@ -16,13 +16,13 @@
   coreutils,
   gdb,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-04",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "ff1d7952af2be30a53555cfd3d60436ed362cb04"
+      "3a7b4797f27f6758b9418e98131fbd0b6fb2e522"
     else
       "v${version}",
-  hash ? "sha256-yzheY5btv8l13fo5C+sFxiTHvL7lMF15KoF6toSTyuc=",
+  hash ? "sha256-Gw7u+2EbyPXk3C083burO3PA4I91g+vrxH4NWXYX3Oo=",
   doCheck ? false,
 }:
 
