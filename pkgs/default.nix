@@ -808,8 +808,8 @@ let
     orfs = openroad-flow-scripts-wrapper;
     klayout_0 = callPackage ./klayout {
       klayout = basePkgs.klayout;
-      version = "0.30.13";
-      hash = "sha256-XPHV0pfHnRuwnMU5FLwPFyJramP23dLxPbCRc7NcGMs=";
+      version = "0.30.14";
+      hash = "sha256-PNRVLl93aClju06fROow5mVvQuRddoj4uqbY0fWKv7I=";
     };
     klayout = callPackage ./klayout {
       klayout = basePkgs.klayout;
