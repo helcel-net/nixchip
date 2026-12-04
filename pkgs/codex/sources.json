@@ -1,15 +1,15 @@
 {
-  "version": "0.170.0",
+  "version": "0.174.0",
   "hashes": {
-    "x86_64-linux": "sha256-0FSRbM0opTggN2uNL3yHUYTKj0D81Eu6vrjuJAziR/U=",
-    "aarch64-linux": "sha256-DaawYfa1IjkBpac+hBvRRmWW4u9iDWiCM2D+vtL/frw=",
-    "x86_64-darwin": "sha256-yFi7AUmwA6jPiEChFDxNlT8YvqI7puqGHV/fC14ppaM=",
-    "aarch64-darwin": "sha256-fJ8h1cuuSGDRSzef3PcJ/zmc6HT9cUtYeD4bQZnCuak="
+    "x86_64-linux": "sha256-9yRAMgTpxCzk1PfUo94Vsdeq2yZ80N2G4fjW5tpUrKE=",
+    "aarch64-linux": "sha256-Dp0Wctq6vn/wrNt4Em1E+u+rp0gYBefxra1vluNxJ18=",
+    "x86_64-darwin": "sha256-qlKRLFnXHmv9YeyK8rXaGTo2ozP7VLuBzCpR2kXVlXw=",
+    "aarch64-darwin": "sha256-EprsIRovyv/HKS/KS32aQT2qh7HLViuDsx7TBYuyItA="
   },
   "hostHashes": {
-    "x86_64-linux": "sha256-GKsp2XBYaJAIXD66HVUGj9ZiYhVIVeUaVPNwhSL6TcU=",
-    "aarch64-linux": "sha256-iuhxxdSUqlhC//N627rJylhrDIr0DYDZD+uNHhD4alk=",
-    "x86_64-darwin": "sha256-JwkqI1UWdz24iSfHQTu9VOcDDMXZbWYViFFDjvkFx0E=",
-    "aarch64-darwin": "sha256-b6SMAjtEW/xS638CanE/WSpY5F0x5H02pUmNdbvW+8o="
+    "x86_64-linux": "sha256-nN0xDzb3LnyrYYVqniGCBRIjW9QZI+qx+Gz3NiPRHnQ=",
+    "aarch64-linux": "sha256-OqA271cEvWm2qHmizWYCafs0QZQjdz+74P5JEQmyUZg=",
+    "x86_64-darwin": "sha256-eCF0Bl38wPmVNUIHo8LxZAcXVNlVDy/4Mne9mgHJ19Y=",
+    "aarch64-darwin": "sha256-1NCcdPJ5MlFp+Iav9NDgZAohMc4j1tRzvo/J6lQJ8Fg="
   }
 }
