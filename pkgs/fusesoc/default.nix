@@ -7,10 +7,10 @@
   # pinned fusesoc2 slot keeps nixpkgs' edalize untouched.
   edalize ? null,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-08",
   rev ?
-    if lib.hasPrefix "unstable-" version then "7b7fa28c58d2825412080c62606e422022933fb8" else version,
-  hash ? "sha256-A2IaBpyNNHr6cBa7Ur/zpuqAt+AQEvS6dplgFs3IuIk=",
+    if lib.hasPrefix "unstable-" version then "384fb419ca58380d721682fdbaf88048d38dea9f" else version,
+  hash ? "sha256-BVTOvFA0g6Zno3uTfhKnNQaWChRz7SzPTxf+dLExYrY=",
   ...
 }:
 
