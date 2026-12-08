@@ -1011,11 +1011,11 @@ let
             dep
         ) old.buildInputs;
       }
-    )) "unstable-2026-11-18" (githubSource {
+    )) "unstable-2026-12-08" (githubSource {
       owner = "cvc5";
       repo = "cvc5";
-      rev = "0aae5a0f4b784bd997bd6e8f2cb6d1d31fc567df";
-      hash = "sha256-0sQYYzxg/iMq5nm8uoK1SHTM/wb7CHeDttAsT/ZwYNA=";
+      rev = "027081b23cde846bca9990056c116aed4aea029d";
+      hash = "sha256-ZhOY7UT4HyxN64WNeTun+RqlqWIZrrSZw2tOHdPIEVE=";
     });
 
     aiger_1 = callPackage ./aiger {
