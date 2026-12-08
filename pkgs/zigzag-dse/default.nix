@@ -25,8 +25,8 @@
   typing-extensions,
   ml-dtypes,
   dill,
-  version ? "3.10.0",
-  hash ? "sha256-9hp+lkO0u7v3ivDDARBReGLBjOQ3im5FoJ5OpPgk/DE=",
+  version ? "3.10.1",
+  hash ? "sha256-s9t3yLhQ+60EmhhDLSWesQDPUSCk15gNjR+yyGA/gGM=",
 }:
 
 let
