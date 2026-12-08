@@ -2,9 +2,9 @@
   fetchFromGitHub,
   abc-verifier,
   nix-update-script,
-  version ? "unstable-2026-11-17",
-  rev ? "c2c7046d26bb2471c594085599c9e7d4d774fabb",
-  hash ? "sha256-GKkC+VNJ/O/uTDvYzFjHmbzfgNM2xAcnljGCJ8E+vMo=",
+  version ? "unstable-2026-12-08",
+  rev ? "4669be7aff551411bb05fe724389300818625205",
+  hash ? "sha256-b2iDQhNaqUM6cLXCzJNfTWvVBkjNQBAmbAjaxazKjxc=",
   ...
 }:
 
