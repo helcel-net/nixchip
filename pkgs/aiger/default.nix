@@ -3,13 +3,13 @@
   fetchFromGitHub,
   aiger,
   nix-update-script,
-  version ? "unstable-2026-06-26",
+  version ? "unstable-2026-12-08",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "039ec1a2cc37d3093ac35c4b6df65336b346f409"
+      "3fcb54954862c99cf45c6cd813087191c01fd215"
     else
       "refs/tags/rel-${version}",
-  hash ? "sha256-evW5QSdXnT5rgxCRBYnvrE2zUAu/ZuH4Y2jHznXNAn4=",
+  hash ? "sha256-Owg5gx+wftgteKqh+UhhnZBzecGup/dAwyzITiV9d+o=",
   ...
 }:
 
