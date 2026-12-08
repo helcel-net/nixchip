@@ -27,8 +27,8 @@
   numpy,
   pandas,
   protobuf,
-  version ? "2.5.0",
-  hash ? "sha256-QXidl6CT2nWNqJ0dUnEyIyh2zxPMoLfFYdTXZvtB75U=",
+  version ? "2.5.1",
+  hash ? "sha256-6/d4bQ8EghsYPuRcpWu2vG6p06c6h/hw8XtdBGokqyI=",
 }:
 
 let
