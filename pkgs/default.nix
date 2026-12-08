@@ -371,12 +371,12 @@ let
               ];
             })
         )
-        "0.16"
+        "0.17.1"
         (githubSource {
           owner = "riscv";
           repo = "sail-riscv";
-          rev = "0.16";
-          hash = "sha256-rDFZDNXweJzEFI6FYdG4CEbk49aZiCW3MVgm57yHqNE=";
+          rev = "0.17.1";
+          hash = "sha256-LuGUUoQpoXyoCSO9Ml4D7HAzpCe67gwsimcgvihovIk=";
         });
     # v1.1.0 (2021) predates GCC no longer including <cstdint> transitively.
     spike_1 =
