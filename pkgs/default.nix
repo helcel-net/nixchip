@@ -727,11 +727,11 @@ let
       hash = "sha256-sXfNf03s1fRQtGVFE5ArZBKjTkBqDLdM9L+SK/ivzSM=";
     });
     # Branch-tracking; tagged releases live in trellis_1.
-    trellis = branchOverride (basePkgs.trellis.overrideAttrs trellisFromSubmodules) "unstable-2026-11-16" (githubSource {
+    trellis = branchOverride (basePkgs.trellis.overrideAttrs trellisFromSubmodules) "unstable-2026-12-08" (githubSource {
       owner = "YosysHQ";
       repo = "prjtrellis";
-      rev = "2d12005ab9703ff60603d7ae91dca254939e671f";
-      hash = "sha256-bWTyT9qUu0Vs7e+qoPfCSSm2//6rHG4wgKKsjbULRps=";
+      rev = "40ce64597a881040964a1f737af36f2dd351d4df";
+      hash = "sha256-XoHCaU6CazJ1CUaHwKe7+C2rKrZ3tyXcLOqX3lerG5Q=";
       fetchSubmodules = true;
     });
     trellis_1 = pinnedOverride (basePkgs.trellis.overrideAttrs trellisFromSubmodules) "1.4" (githubSource {
