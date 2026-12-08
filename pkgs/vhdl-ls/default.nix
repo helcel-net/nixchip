@@ -3,13 +3,13 @@
   fetchFromGitHub,
   vhdl_ls,
   nix-update-script,
-  version ? "unstable-2026-11-17",
+  version ? "unstable-2026-12-08",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "0c8a2e1c27795b283cf6cd7c18c73c1b0d6c6820"
+      "048f15f758cf01418cc826327bbf46fc7b84b95d"
     else
       "v${version}",
-  hash ? "sha256-Dfom+ixxGQTYoBDd8FE3z/F/w6uLrODyYldlKOpVUEM=",
+  hash ? "sha256-Rtb9f2mdtKA7RzDws2mdI9cQHuvaIN6F0JAIGhDgHlA=",
   cargoHash ? "sha256-hz7zR+mvAt3ojZriEs6nWrkK3u7vB3gTYXPhKXsNV1E=",
   ...
 }:
