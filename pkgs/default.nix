@@ -627,12 +627,12 @@ let
     });
     # HEAD surelog needs HEAD uhdm (see surelog_1: lockstep releases).
     surelog =
-      branchOverride (basePkgs.surelog.override { inherit uhdm; }) "unstable-2026-11-17"
+      branchOverride (basePkgs.surelog.override { inherit uhdm; }) "unstable-2026-12-16"
         (githubSource {
           owner = "chipsalliance";
           repo = "surelog";
-          rev = "c7ac0a6abecd30da44d221c0c78879791322fc7d";
-          hash = "sha256-pkMCSgcR8njHojR6BPPozkdNHhAeBJ4qH9itb+Mtyj4=";
+          rev = "711f3e66a9bb2dc3c21c3171bf6b229744aa87bc";
+          hash = "sha256-0at+OYIwTbQZZJwf2hY6+rzqiyMk2lMb+CaNjA9R1jU=";
         });
     uhdm_1 = pinnedOverride basePkgs.uhdm "1.88" (githubSource {
       owner = "chipsalliance";
