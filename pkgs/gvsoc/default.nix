@@ -10,9 +10,9 @@
   elfutils,
   makeWrapper,
   nix-update-script,
-  version ? "unstable-2026-11-18",
-  rev ? "0545d711281cff9df1f215f2b41bfdd7d813195d",
-  hash ? "sha256-+0JBiHVHReF2T+O+8RTekbbC7XUPX6Mcxp+0JHpzJlk=",
+  version ? "unstable-2026-12-16",
+  rev ? "0a910c05ddd0d0078ace0773be6fa35cb6b01a96",
+  hash ? "sha256-yPMcbBWVnUEcsK6Ih11gNQcN3k87kwYJy6fxN7ekPLE=",
 }:
 
 let
