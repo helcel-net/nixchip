@@ -13,10 +13,10 @@
   zlib,
   readline,
   nix-update-script,
-  version ? "unstable-2026-11-17",
-  rev ? "a1658e32739e4a371aad51a04513ad517007bafd",
+  version ? "unstable-2026-12-16",
+  rev ? "9929a4eba877f13f6b62e2351f74b70fb0c9f1e8",
   fetchSubmodules ? true,
-  hash ? "sha256-1M4Xy1VjV9yxrrZAA0/ZXz9ynfycBlqK5ReQRTs1TZ4=",
+  hash ? "sha256-8I7SPis0s87sKf9zaFrzBvEtA5CMa9bEunBgskszieY=",
 }:
 
 stdenv.mkDerivation {
