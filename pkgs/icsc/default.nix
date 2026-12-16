@@ -5,9 +5,9 @@
   cmake,
   llvmPackages_18,
   protobuf,
-  version ? "unstable-2026-11-17",
-  rev ? "549f7dd9d90fc1ab585aab42ac3d376b88c2d43a",
-  hash ? "sha256-Xrbr8IeUCQtjEALvOvECJmHyyc1dHqJKUL7iTWVD/QQ=",
+  version ? "unstable-2026-12-16",
+  rev ? "83d3e6fb41c7d7405f4efb792218710635b11fe4",
+  hash ? "sha256-LgqffTerfF1vyKEP0QD17susMf0PJF1Z5C2zD+2HDF0=",
 }:
 
 let
