@@ -720,11 +720,11 @@ let
       hash = "sha256-1USlK3IEGF/DNsa0Gc8D2NQCq4WNjeQmyeDAViQQ3rM=";
       fetchSubmodules = true;
     });
-    icestorm = branchOverride basePkgs.icestorm "unstable-2026-11-10" (githubSource {
+    icestorm = branchOverride basePkgs.icestorm "unstable-2026-12-16" (githubSource {
       owner = "YosysHQ";
       repo = "icestorm";
-      rev = "00da9c3e6ceff056248e3451dd6fd3210d6ceec9";
-      hash = "sha256-sXfNf03s1fRQtGVFE5ArZBKjTkBqDLdM9L+SK/ivzSM=";
+      rev = "3e2956fe3bb7d216d3e796a3ad5e8e122b7ae1a7";
+      hash = "sha256-YNx0Koz1mA5+cycdmfArSkLUZZFmZIuJS/s9qRpp7KA=";
     });
     # Branch-tracking; tagged releases live in trellis_1.
     trellis = branchOverride (basePkgs.trellis.overrideAttrs trellisFromSubmodules) "unstable-2026-11-16" (githubSource {
