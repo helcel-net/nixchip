@@ -640,11 +640,11 @@ let
       rev = "v1.88";
       hash = "sha256-Zdd3j6J8Gse/AD4zz0BlCDcU1qyE4ByJKkM/3XHy4mc=";
     });
-    uhdm = branchOverride basePkgs.uhdm "unstable-2026-11-17" (githubSource {
+    uhdm = branchOverride basePkgs.uhdm "unstable-2026-12-22" (githubSource {
       owner = "chipsalliance";
       repo = "UHDM";
-      rev = "ffb2734fedcdedef3e7e15f889018b308f6eb6d0";
-      hash = "sha256-Zdd3j6J8Gse/AD4zz0BlCDcU1qyE4ByJKkM/3XHy4mc=";
+      rev = "a23835522abaa9765b90ce341094452ef2a4d524";
+      hash = "sha256-wcEDY7fzH7FccwzvU73qKDe0L65QTwaK1pMKiaucDAo=";
     });
 
     # ── FPGA back-end ──────────────────────────────────────────────────────────
