@@ -3,10 +3,10 @@
   fetchFromGitHub,
   xschem,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-22",
   rev ?
-    if lib.hasPrefix "unstable-" version then "4d81c7b5689ca230c507eb19dd46f3a2a6a5d607" else version,
-  hash ? "sha256-5/BGndF5s9n7nmQ7GD9lccjWxJSahb91VRWOJT5F8Yc=",
+    if lib.hasPrefix "unstable-" version then "e21a076c3f2de0c9360264219c7241e476522c87" else version,
+  hash ? "sha256-OLXeYpvjsVtFv55llkcD4k8feH4V1+v2uKX8p9t6ys8=",
   ...
 }:
 
