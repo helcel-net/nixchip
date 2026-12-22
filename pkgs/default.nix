@@ -897,10 +897,10 @@ let
       hash = "sha256-SkzwuhK6NN2Ixqt1r46wHiUVnOWbGUfq/gmV/RRCckI=";
     };
     eqy = callPackage ./eqy { };
-    mcy_0 = pinnedOverride basePkgs.mcy "0.71" (githubSource {
+    mcy_0 = pinnedOverride basePkgs.mcy "0.72" (githubSource {
       owner = "YosysHQ";
       repo = "mcy";
-      rev = "v0.71";
+      rev = "v0.72";
       hash = "sha256-50IFGHuqL9ayghtobtryo/HTvRmMEmI28YxHnyFRIrY=";
     });
 
