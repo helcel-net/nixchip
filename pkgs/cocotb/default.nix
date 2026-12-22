@@ -5,13 +5,13 @@
   cmake,
   ninja,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-22",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "f20d0e4aefddbe28fde2ee901ff065601f5d1c42"
+      "9174f2ff4156477f6f092099a8c4e7386acf0b4e"
     else
       "refs/tags/v${version}",
-  hash ? "sha256-W4RHna0X/wD3+qbpvcNtkcQGczXQx4thhf8kUuRy2gQ=",
+  hash ? "sha256-e8QUwDmUeCDIVG2WVejadCwjdN1bvrb9K9YVeRtodOc=",
   ...
 }:
 
