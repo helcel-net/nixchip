@@ -7,9 +7,9 @@
   tomlplusplus,
   nix-update-script,
   yosys,
-  version ? "unstable-2026-11-17",
-  rev ? "fc131711d4e88035f5af0a28fa25b6c7fae2380e",
-  hash ? "sha256-TvzNOjH/IxLkZPyIArSfUXDv74ivGYFI+AXeZQAU034=",
+  version ? "unstable-2026-12-22",
+  rev ? "14669eadab045dd8044d36173311475edf9f67d7",
+  hash ? "sha256-AnqaGZqlx/xuX5UWlTMnoYqRZX4RpW0C5AAwpkje/ZE=",
 }:
 
 let
