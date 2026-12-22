@@ -2,9 +2,9 @@
   fetchFromGitHub,
   spike,
   nix-update-script,
-  version ? "unstable-2026-11-18",
-  rev ? "7d1ee24bcc3308557e1c6a45c579db9ca5e97dd9",
-  hash ? "sha256-n2sPqZK8kmCLWhWPZDBZnFVZtN8alVShPVqSkV7+IoQ=",
+  version ? "unstable-2026-12-22",
+  rev ? "7b0bced84fcb4d562db2ab5f93d563eb174d31dc",
+  hash ? "sha256-or6ONMzgD1LzvU17iW/TgOmCTu1RWcpF0XooVDcjzBk=",
   ...
 }:
 
