@@ -4,9 +4,9 @@
   fetchFromGitHub,
   gnumake,
   nix-update-script,
-  version ? "unstable-2026-11-18",
-  rev ? "ebbcb27eed740b33137788504186768d7399a794",
-  hash ? "sha256-+PasxsOrCPTXeyr3+ToiiQWz/RW7RkPcpU2pAeDPnlg=",
+  version ? "unstable-2026-12-22",
+  rev ? "4d6cab2e7afe6b3eeb96b0dc625e405772aa4a92",
+  hash ? "sha256-szLJWd2Ctk64tI8OLsh9akLUyTOVeOKhy3j8gK3t8e4=",
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "openroad-flow-scripts";
