@@ -588,12 +588,12 @@ let
     # can follow it; registry and dependency pins are refreshed with it.
     verible_0 =
       (callPackage ./verible {
-        version = "0.0-4302-gc6b29d62";
-        rev = "v0.0-4302-gc6b29d62";
-        hash = "sha256-QedWoBRalRKmrz7H+omqHhEMcqHQ796Wlzsyb0pOLXQ=";
-        gitVersion = "v0.0-4302-gc6b29d62";
-        registryRev = "6e097e58caf8fdceb8efae0ae21d1ab871a25a82";
-        registryHash = "sha256-LwdDEs7uQdKG1L64Pv6u/YNycKPDPGt9PvT+uh+Zlv0=";
+        version = "0.0-4306-g230db676";
+        rev = "v0.0-4306-g230db676";
+        hash = "sha256-SInQ4Fgv+WTLAiFNJBMtzCjYjhl/rUG/WQ1Ym8J93s0=";
+        gitVersion = "v0.0-4306-g230db676";
+        registryRev = "39b4ba5950ad6688aad406f3a7bdc0587ffc72c4";
+        registryHash = "sha256-9+S8VAgChATtmng3G0yq0fjDR6/vo1oXHLIfI6DiruY=";
         depsHash = "sha256-RXji3oV9ccUfje8+i73w7dox9e4wZH3KADJ+YecFgL4=";
       }).overrideAttrs
         (old: {
