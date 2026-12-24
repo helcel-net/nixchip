@@ -40,10 +40,10 @@
   libxkbcommon,
   git,
   python3,
-  version ? "unstable-2026-11-18",
-  rev ? "8c9084f85c0e0ccf9b3daf0f65c66484d82a7695",
-  hash ? "sha256-0sozCtRfEvM9gVtmkYeVzcoOutRoKJK1LV/N9GAD7WM=",
-  depsHash ? "sha256-jvBFGVRmBmWyLuwhajJWojfHYT0MwcqoLbpNaXZJk5c=",
+  version ? "unstable-2026-12-08",
+  rev ? "3ae34f38b68dbbd0337ac37840a36d7b17dd6b06",
+  hash ? "sha256-Eug96PqYDEvBk04GTpE5LsEDcH0svUi5+yFKaK//yeI=",
+  depsHash ? "sha256-FdrwWJmZ6rWpNETZpff/Po8G0EWbb/heCV3/gUn64F8=",
   ...
 }:
 
