@@ -2,9 +2,9 @@
   fetchFromGitHub,
   ghdl,
   nix-update-script,
-  version ? "unstable-2026-11-18",
-  rev ? "770e21a509051ac310f100e34c2e844207f2dc13",
-  hash ? "sha256-lWwFlLA5Cas82DppnpqKEMDUNkTaH/7ZN+cNTXwNsZQ=",
+  version ? "unstable-2026-12-22",
+  rev ? "bc6702dccab608b974fae2c234c54be3cbd037e8",
+  hash ? "sha256-gUuYVnb+4Eh3jaopteBjJ2VFeutclHhi4GrZ2Lfn1Gc=",
   ...
 }:
 
