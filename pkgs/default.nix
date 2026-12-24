@@ -933,11 +933,11 @@ let
     # branches, so the revisions come from upstream's own flake.lock -- the one
     # combination cryptominisat is released against.
     cryptominisat_5 =
-      (pinnedOverride basePkgs.cryptominisat "5.18.0" (githubSource {
+      (pinnedOverride basePkgs.cryptominisat "5.19.0" (githubSource {
         owner = "msoos";
         repo = "cryptominisat";
-        rev = "release/v5.18.0";
-        hash = "sha256-E8FaUz4FEnB1+qfFRzatZgQ9BEosKWncYxUK40wmKXs=";
+        rev = "release/v5.19.0";
+        hash = "sha256-NrWhsv/GgFswfemRB+8s4co9btkBP5ggYpv4V2mbyHY=";
       })).overrideAttrs
         (old: {
           # Upstream renamed src/picosat -> src/mpicosat and already uses plain
