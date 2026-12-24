@@ -447,9 +447,9 @@ let
     });
     sv-lang_12 = callPackage ./sv-lang {
       sv_lang = basePkgs.sv-lang;
-      version = "12.1";
-      rev = "v12.1";
-      hash = "sha256-QVMlxrGPy+cxpQW5/v+JmC+IJ05cHHpaKCzvIdaxTHE=";
+      version = "12.2";
+      rev = "v12.2";
+      hash = "sha256-2qu4kCd+gpU1FQPt2G0RNlP1c7Qa7wcxLCASvo2gQ3s=";
     };
     sv-lang = callPackage ./sv-lang {
       sv_lang = basePkgs.sv-lang;
