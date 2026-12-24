@@ -816,8 +816,8 @@ let
     };
     magic-vlsi_8 = callPackage ./magic-vlsi {
       magic-vlsi = basePkgs.magic-vlsi;
-      version = "8.3.704";
-      hash = "sha256-jOc6UpGYqj+UJkvaJ6DdYQnaB6CQrkieV1nGk23yD7Q=";
+      version = "8.3.709";
+      hash = "sha256-ABCuH6ijZYOaa8VE+2sNSJ7hW/mzB5HoMifg2Zt9P/Q=";
     };
     magic-vlsi = callPackage ./magic-vlsi { magic-vlsi = basePkgs.magic-vlsi; };
     netgen-vlsi_1 = pinnedOverride basePkgs.netgen-vlsi "1.5.321" (githubSource {
