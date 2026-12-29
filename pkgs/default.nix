@@ -713,11 +713,11 @@ let
     });
     # 3rdparty/googletest and tests/gui are submodules; without fetchSubmodules
     # their directories are empty and CMake aborts on the missing subdirectories.
-    nextpnr = branchOverride nextpnrHeadBase "unstable-2026-11-18" (taggedGithubSource {
+    nextpnr = branchOverride nextpnrHeadBase "unstable-2026-12-29" (taggedGithubSource {
       owner = "YosysHQ";
       repo = "nextpnr";
-      rev = "c6ec5a590a2db5072734c41cddb64ca50c9d4dc2";
-      hash = "sha256-1USlK3IEGF/DNsa0Gc8D2NQCq4WNjeQmyeDAViQQ3rM=";
+      rev = "ad890a9a615457438250af3f7bca2d4bd2bac24c";
+      hash = "sha256-RzY0GQzddP2WjL6f10MIEgSeb7QQIhmn56PpajCMahk=";
       fetchSubmodules = true;
     });
     icestorm = branchOverride basePkgs.icestorm "unstable-2026-11-10" (githubSource {
