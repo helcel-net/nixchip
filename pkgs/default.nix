@@ -862,11 +862,11 @@ let
       hash = "sha256-f+8EdTZLQcbP+WEXUlVg/vIj+jp1FQ7E0QT0gsXfgTw=";
       fetchSubmodules = true;
     });
-    qucs-s = branchOverride (basePkgs.qucs-s.overrideAttrs qucsSFixes) "unstable-2026-11-17" (githubSource {
+    qucs-s = branchOverride (basePkgs.qucs-s.overrideAttrs qucsSFixes) "unstable-2026-12-29" (githubSource {
       owner = "ra3xdh";
       repo = "qucs_s";
-      rev = "941b4b2a2774d5db581dfb3538c0b4f83165dcfc";
-      hash = "sha256-RV2sYlqUuwKBaeVD0H8s5hAQ2Tpe9MXYuaFHUUfz9uQ=";
+      rev = "b7836a9a522b54806f8e097aabc294c343fe71c5";
+      hash = "sha256-VnrMzYHZEA2Z1hguKuHMTKB2lJMb1CnEz9DOt01k+ZQ=";
       fetchSubmodules = true;
     });
     xschem_3 = callPackage ./xschem {
