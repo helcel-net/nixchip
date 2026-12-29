@@ -922,11 +922,11 @@ let
       rev = "refs/tags/0.9.1";
       hash = "sha256-3uStLdDFhXVgqzremUPRbxPUcl0IqVg5MRLltgm8rCA=";
     });
-    cadical_3 = pinnedOverride basePkgs.cadical "3.1.0" (githubSource {
+    cadical_3 = pinnedOverride basePkgs.cadical "3.1.1" (githubSource {
       owner = "arminbiere";
       repo = "cadical";
-      rev = "rel-3.1.0";
-      hash = "sha256-yXS0sLkTDOlaOAovoot3omE8ylHk8mYD3y5CptXbCQc=";
+      rev = "rel-3.1.1";
+      hash = "sha256-b4yqomOCF1Gu9KBvOrL8b7wDsOo+leJM8cy9wByXvH0=";
     });
     # cryptominisat pulls CaDiCaL and CaDiBack in with FetchContent at configure time,
     # which no sandbox can do. Both are meelgroup forks declared as unpinned
