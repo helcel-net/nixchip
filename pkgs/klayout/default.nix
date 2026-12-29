@@ -2,13 +2,13 @@
   fetchFromGitHub,
   klayout,
   nix-update-script,
-  version ? "unstable-2026-11-17",
+  version ? "unstable-2026-12-29",
   rev ?
     if builtins.match ".*unstable.*" version != null then
-      "53911acd6dfaa113c188d11d20b2ae290aa60a6b"
+      "368d88a928ee2188cd366245cd83250360f34e8a"
     else
       "v${version}",
-  hash ? "sha256-NZ/0XJFBkxqEORKb+K7IlCCb+5VaMwourZ88Njzjlmw=",
+  hash ? "sha256-ZuU3K4Eo2hiVv9sl1bpyTE+lk1EwbCM/cs5XzSxcE1M=",
   ...
 }:
 
