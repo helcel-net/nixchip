@@ -3,14 +3,14 @@
   fetchFromGitHub,
   iverilog,
   nix-update-script,
-  version ? "unstable-2026-11-18",
+  version ? "unstable-2026-12-29",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "0b15315c14177986b98fcad2940c0c3f98fdc8f9"
+      "1d84af8feca48af53d03610a31882e8aacb35b00"
     else
       "v${lib.replaceStrings [ "." ] [ "_" ] version}",
 
-  hash ? "sha256-gqEWu9Bf9r8hub2NAPT+A21MHEpWCCZwi06QQqcY9ac=",
+  hash ? "sha256-C1iqjNW4h/sVCTdLty8RUJLFbbxzyZcDI3S/CwYShVA=",
   ...
 }:
 
