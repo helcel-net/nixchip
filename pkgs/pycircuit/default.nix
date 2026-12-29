@@ -7,13 +7,13 @@
   python3,
   makeWrapper,
   llvmPackages_22,
-  version ? "unstable-2026-11-17",
+  version ? "unstable-2026-12-29",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "ccbd6379c28af860a96ba341de745a3cd8073f9c"
+      "59e9adb69d033512bd38fe70e6b3ebd4776662ad"
     else
       "v${version}",
-  hash ? "sha256-fcVZQ9FcRzmJr4t6ZFN8824BzyO8j6dFZXGOSx64N80=",
+  hash ? "sha256-B5GEtWPmIKDRV0FjLXQeIvcufRNOtVXj3JrDJKPk5DQ=",
 }:
 
 let
