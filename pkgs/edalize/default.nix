@@ -3,13 +3,13 @@
   edalize,
   lib,
   nix-update-script,
-  version ? "unstable-2026-11-17",
+  version ? "unstable-2026-12-29",
   rev ?
     if lib.hasPrefix "unstable-" version then
-      "d76f10d2dbd37c18119bf260c7bfc2c1f3e8eb40"
+      "795403168c414e161d1b84084870551d7b58cc05"
     else
       "refs/tags/v${version}",
-  hash ? "sha256-AbxXzdddbpCoG+tSQDSFDsX1W67ypTUFVFJfCragCZ0=",
+  hash ? "sha256-xlbdL4WCkdl1HjYO7xHqUkkLflCz967KhdzifvkwP1A=",
   ...
 }:
 
